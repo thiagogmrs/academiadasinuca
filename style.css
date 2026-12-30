@@ -431,7 +431,7 @@ header {
 /* ===========================
    DESTAQUE HAMBÚRGUER (NOVIDADE)
 =========================== */
-.hamburguer-destaque-card {
+/* .hamburguer-destaque-card {
   position: relative;
   overflow: hidden;
   width: 100%;
@@ -541,6 +541,137 @@ header {
   font-weight: 700;
   margin-top: 10px;
   color: #00ff66;
+} */
+
+/* ===========================
+   EVENTOS PRIVADOS
+=========================== */
+.eventos-card {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.8),
+            rgba(0, 0, 0, 0.9)
+        ),
+        url("img-45.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  border: 2px solid var(--vermelho-brand);
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5), 0 0 25px rgba(255, 0, 0, 0.2);
+}
+
+.eventos-conteudo {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  padding: 40px;
+}
+
+.eventos-badge {
+  display: inline-block;
+  color: var(--ouro);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 12px;
+  background: rgba(255, 215, 0, 0.1);
+  border: 1px solid rgba(255, 215, 0, 0.35);
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.eventos-titulo {
+  color: #fff;
+  font-size: 32px;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 10px;
+}
+
+.eventos-chamada {
+  color: var(--ouro);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.eventos-subtitulo {
+  color: var(--texto-secundario);
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.eventos-beneficios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.eventos-item {
+  background: rgba(255, 255, 255, 0.04);
+  border-left: 4px solid var(--vermelho-brand);
+  border-radius: 10px;
+  padding: 14px;
+  color: #eee;
+  font-size: 14px;
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.eventos-item:hover {
+  transform: translateY(-3px);
+  background: rgba(255, 0, 0, 0.1);
+}
+
+.eventos-lateral {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.eventos-cta-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 18px;
+  background: linear-gradient(145deg, rgba(255, 0, 0, 0.1) 0%, rgba(0, 0, 0, 0.7) 100%);
+  border: 1px solid rgba(255, 0, 0, 0.4);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.eventos-cta-texto {
+  color: #ddd;
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.btn-orcamento {
+  display: inline-block;
+  width: 100%;
+  background: var(--verde-whatsapp);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 20px;
+  border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s ease;
+}
+
+.btn-orcamento:hover {
+  background: #1ebe5d;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.7);
 }
 
 /* ===========================
@@ -719,9 +850,9 @@ footer p {
    MEDIA QUERIES (RESPONSIVIDADE)
 =========================== */
 @media (max-width: 900px) {
-  /* Alinhamento no tablet (aplicado à Torre e ao Hambúrguer) */
   .torre-conteudo,
-  .hamburguer-conteudo {
+  .hamburguer-conteudo,
+  .eventos-conteudo {
     grid-template-columns: 1fr;
     gap: 30px;
   }
@@ -741,9 +872,9 @@ footer p {
     font-size: 22px;
   }
 
-  /* Ajustes Estruturais para Mobile (Torre e Hambúrguer) */
   .torre-conteudo,
-  .hamburguer-conteudo {
+  .hamburguer-conteudo,
+  .eventos-conteudo {
     padding: 25px 15px;
     gap: 20px;
   }
@@ -756,11 +887,11 @@ footer p {
   }
 
   .torre-beneficios,
-  .hamburguer-beneficios {
+  .hamburguer-beneficios,
+  .eventos-beneficios {
     grid-template-columns: 1fr;
   }
 
-  /* Ajustes Específicos para a Torre de Chopp preservando os tamanhos base */
   .torre-faixa {
     font-size: 10px;
   }
@@ -775,6 +906,10 @@ footer p {
     font-size: 16px;
   }
 
+  .eventos-titulo {
+    font-size: 24px;
+  }
+
   .torre-preco-valor strong {
     font-size: 58px;
   }
@@ -787,7 +922,6 @@ footer p {
     font-size: 22px;
   }
 
-  /* Ajustes dos Botões Flutuantes para Mobile */
   #btnTopo {
     bottom: 130px;
     right: 20px;
@@ -816,9 +950,6 @@ footer p {
     height: 24px;
   }
 
-  /* ===========================
-     NOVIDADE: IMAGENS DE FUNDO MOBILE PARA TORRE E HAMBÚRGUER
-  =========================== */
   .torre-card {
     background: linear-gradient(rgba(10, 10, 10, 0.75), rgba(24, 24, 24, 0.85)), url('sua-imagem-torre.webp') center/cover no-repeat !important;
   }

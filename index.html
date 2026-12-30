@@ -33,12 +33,13 @@
 
     <nav class="nav-categorias">
       <button class="nav-btn active" onclick="filtrarCategoria('todas', this)">🔥 Todos</button>
+      <button class="nav-btn" onclick="filtrarCategoria('cat-eventos', this)">🎉 Eventos Privados</button>
+      <button class="nav-btn" onclick="filtrarCategoria('cat-mesas', this)">🎱 Mesas</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-torre', this)">🍺 Torre de Chopp</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-combos', this)">🎱 Combos</button>
       <!-- <button class="nav-btn" onclick="filtrarCategoria('cat-hamburguer', this)">🍔 Hambúrguer</button> -->
       <button class="nav-btn" onclick="filtrarCategoria('cat-petiscos', this)">🍟 Petiscos</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-copao', this)">🍹 Copão</button>
-      <button class="nav-btn" onclick="filtrarCategoria('cat-mesas', this)">🎱 Mesas</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-cervejas', this)">🍺 Cervejas</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-refrigerantes', this)">🥤 Refrigerantes</button>
       <button class="nav-btn" onclick="filtrarCategoria('cat-energeticos', this)">⚡ Energéticos</button>
@@ -48,6 +49,29 @@
 
   <!-- CONTEÚDO PRINCIPAL -->
   <div class="container">
+
+
+        <!-- MESAS -->
+    <section class="categoria" id="cat-mesas">
+      <h2>🎱 Mesas</h2>
+      <div class="cards">
+        <div class="card mesa-pro">
+          <h3>Mesa Pro Hora</h3>
+          <p>Opção certa para quem deseja ir além e jogar como os profissionais jogam</p>
+          <div class="preco">R$ 30,00</div>
+        </div>
+        <div class="card mesa-semi">
+          <h3>Mesa Semi Pro Hora</h3>
+          <p>Opção certa para se divertir com os amigos e dar boas risadas</p>
+          <div class="preco">R$ 20,00</div>
+        </div>
+        <div class="card extra">
+          <h3>Partida Extra</h3>
+          <p>Faça um story no Instagram mencionando a Academia da Sinuca e jogue uma partida sem nenhum custo</p>
+          <div class="preco">R$ 00,00</div>
+        </div>
+      </div>
+    </section>
 
     <!-- TORRE DE CHOPP -->
     <section class="categoria" id="cat-torre">
@@ -82,7 +106,7 @@
       </div>
     </section>
 
-       <!-- COMBOS -->
+    <!-- COMBOS -->
     <section class="categoria" id="cat-combos">
       <h2>🎱 Combos</h2>
       <div class="cards">
@@ -92,7 +116,7 @@
           <div class="preco">R$ 49,90</div>
         </div>
 
-         <div class="card animation combos-ball8">
+        <div class="card animation combos-ball8">
           <div class="faixa-destaque">O MAIS PEDIDO!</div>
           <h3>Combo Torre Ball</h3>
           <p>1 Hora Mesa Semi ou Pro + Batata 350g + Torre de Chopp 1.5 Litros</p>
@@ -107,11 +131,11 @@
         </div>
       </div>
     </section>
-    
-          <!-- SEÇÃO DESTAQUE: HAMBÚRGUER -->
+
+    <!-- SEÇÃO DESTAQUE: HAMBÚRGUER -->
     <!-- <section class="categoria hamburguer-destaque-card" id="cat-hamburguer"> -->
       <!-- <div class="hamburguer-faixa">LANÇAMENTO</div> -->
-<!-- 
+      <!--
       <div class="hamburguer-conteudo">
         <div class="hamburguer-info">
           <h2 class="hamburguer-titulo">🍔 Hambúrguer</h2>
@@ -151,11 +175,11 @@
           <p>Porção crocante e saborosa</p>
           <div class="preco">R$ 29,90</div>
         </div>
-       <div class="card pastelzinho">
+        <div class="card pastelzinho">
           <h3>Pastelzinho</h3>
           <p>Pastelzinhos de carne ou goiabada contendo 10 unidades</p>
           <div class="preco">R$ 28,90</div>
-        </div>  
+        </div>
         <div class="card batata-350g">
           <h3>Batata Frita 350g</h3>
           <p>Porção crocante e saborosa</p>
@@ -198,7 +222,7 @@
           <p>Copão de 700ml com energético, gelo filtrado e dose Black Fire</p>
           <div class="preco">R$ 16,90</div>
         </div>
-            <div class="card coca-cola-700ml">
+        <div class="card coca-cola-700ml">
           <h3>Copão de Coca Cola 700ml</h3>
           <p>Refrigerante gelado</p>
           <div class="preco">R$ 9,90</div>
@@ -267,7 +291,7 @@
     <section class="categoria" id="cat-refrigerantes">
       <h2>🥤 Refrigerantes</h2>
       <div class="cards">
-         <div class="card coca-cola-700ml">
+        <div class="card coca-cola-700ml">
           <h3>Copão de Coca Cola 700ml</h3>
           <p>Refrigerante gelado</p>
           <div class="preco">R$ 9,90</div>
@@ -369,26 +393,33 @@
       </div>
     </section>
 
+    <!-- EVENTOS PRIVADOS -->
+    <section class="categoria" id="cat-eventos">
+      <h2>🎉 Eventos Privados</h2>
+      <div class="eventos-card">
+        <div class="eventos-conteudo">
+          <div class="eventos-info">
+            <span class="eventos-badge">RESERVA EXCLUSIVA</span>
+            <h3 class="eventos-titulo">Alugue a Academia da Sinuca!</h3>
+            <p class="eventos-chamada">Gostou da Academia da Sinuca e gostaria de fazer seu evento privado com familiares e amigos ?</p>
+            <p class="eventos-subtitulo">O espaço fechado ideal para aniversários, confraternizações de empresas, torneios entre amigos e despedidas.</p>
 
+            <div class="eventos-beneficios">
+              <div class="eventos-item">🔒 Ambiente fechado e controlado</div>
+              <div class="eventos-item">🎱 Mesas Pro e Semi Pro liberadas</div>
+              <div class="eventos-item">🍺 Acesso a copa e telão com músicas</div>
+              <div class="eventos-item">🍟 Opção de pacotes com petiscos e bebidas</div>
+            </div>
+          </div>
 
-    <!-- MESAS -->
-    <section class="categoria" id="cat-mesas">
-      <h2>🎱 Mesas</h2>
-      <div class="cards">
-        <div class="card mesa-pro">
-          <h3>Mesa Pro Hora</h3>
-          <p>Opção certa para quem deseja ir além e jogar como os profissionais jogam</p>
-          <div class="preco">R$ 30,00</div>
-        </div>
-        <div class="card mesa-semi">
-          <h3>Mesa Semi Pro Hora</h3>
-          <p>Opção certa para se divertir com os amigos e dar boas risadas</p>
-          <div class="preco">R$ 20,00</div>
-        </div>
-        <div class="card extra">
-          <h3>Partida Extra</h3>
-          <p>Faça um story no Instagram mencionando a Academia da Sinuca e jogue uma partida sem nenhum custo</p>
-          <div class="preco">R$ 00,00</div>
+          <div class="eventos-lateral">
+            <div class="eventos-cta-box">
+              <p class="eventos-cta-texto">Consulte disponibilidade e monte um pacote personalizado.</p>
+              <a href="https://wa.me/5553991839981?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20valores%20e%20disponibilidade%20para%20alugar%20o%20espa%C3%A7o%20para%20um%20evento%20privado." target="_blank" class="btn-orcamento">
+                📲 Solicitar Orçamento
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
